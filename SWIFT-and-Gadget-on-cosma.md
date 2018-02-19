@@ -21,9 +21,9 @@ cat >submit.lsf.sh <<'EOF'
 #BSUB -q cosma5
 #BSUB -W 72:00
 #BSUB -n 512
-#BSUB -J `basename $PWD`
-#BSUB -oo ./`basename $PWD`_out.%J
-#BSUB -eo ./`basename $PWD`_err.%J
+#BSUB -J Benchmark_EAGLE_50
+#BSUB -oo ./Benchmark_EAGLE_50_out.%J
+#BSUB -eo ./Benchmark_EAGLE_50_err.%J
 #BSUB -N
 mpirun -aff=automatic:latency Gadget/P-Gadget3 eagle.param 2 23
 EOF
@@ -42,9 +42,9 @@ cat >submit.lsf.sh <<'EOF'
 #BSUB -q cosma5
 #BSUB -W 72:00
 #BSUB -n 512
-#BSUB -J `basename $PWD`
-#BSUB -oo ./`basename $PWD`_out.%J
-#BSUB -eo ./`basename $PWD`_err.%J
+#BSUB -J Benchmark_EAGLE_IO
+#BSUB -oo ./Benchmark_EAGLE_IO_out.%J
+#BSUB -eo ./Benchmark_EAGLE_IO_err.%J
 #BSUB -N
 mpirun -aff=automatic:latency Gadget/P-Gadget3 eagle.param 2 23
 EOF
@@ -57,17 +57,17 @@ See `mpi_submit` for further options. Simulation can be controlled using `eagle.
 ssh cosma
 cd dc-wood2
 curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/SWIFT-Benchmark.tar.gz | tar xf
-cd SWIFT-Benchmark
+cd SWIFT-Benchmark/swiftsim
 ./autogen.sh && ./configure --disable-doxygen-doc && make
-cd swiftsim/examples/EAGLE_25
+cd examples/EAGLE_25
 cat >submit.lsf.sh <<'EOF'
 #BSUB -P ds006
 #BSUB -q cosma5
 #BSUB -W 72:00
-#BSUB -n 512
-#BSUB -J `basename $PWD`
-#BSUB -oo ./`basename $PWD`_out.%J
-#BSUB -eo ./`basename $PWD`_err.%J
+#BSUB -n 8
+#BSUB -J SWIFT-Benchmark
+#BSUB -oo ./SWIFT-Benchmark_out.%J
+#BSUB -eo ./SWIFT-Benchmark_err.%J
 #BSUB -N
 #BSUB -R "span[ptile=1]"
 mpirun ../swift_mpi -s -a -t 16 -n 4096 eagle_25.yml
