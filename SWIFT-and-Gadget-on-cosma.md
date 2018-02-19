@@ -1,0 +1,55 @@
+1. Register/log into SAFE with project code `ds006`: https://safe.epcc.ed.ac.uk/dirac/signup.jsp
+2. Request login account for `cosma`
+3. Wait
+4. Receive login instructions, including path to data directory (5TB vs 5GB home)
+5. Login and run benchmarks. Note that `cosma` uses LSF and `dc-wood2` is a symlink to my data directory.
+
+### [Gadget](https://wwwmpa.mpa-garching.mpg.de/~volker/gadget/):
+#### Benchmark_EAGLE_50
+````
+    ssh cosma
+    cd dc-wood2
+    curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_50.tar | tar x
+    cd L50
+    (cd Gadget && make clean && make)
+    bsub -P ds006 -q cosma5 -W 72:00 -n 512 -J `basename $PWD` -oo ./`basename $PWD`_out.%J -eo ./`basename $PWD`_err.%J -N mpirun -aff=automatic:latency Gadget/P-Gadget3 eagle.param 2 23
+````
+See `submit.sh` for further options. Simulation can be controlled using `eagle.param`.
+#### Benchmark_EAGLE_IO
+````
+    ssh cosma
+    cd dc-wood2
+    curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_IO.tar.gz | tar x
+    cd L25_io_heavy
+    (cd Gadget && make clean && make)
+    bsub -P ds006 -q cosma5 -W 72:00 -n 512 -J `basename $PWD` -oo ./`basename $PWD`_out.%J -eo ./`basename $PWD`_err.%J -N mpirun -aff=automatic:latency Gadget/P-Gadget3 eagle.param 2 23
+````
+See `mpi_submit` for further options. Simulation can be controlled using `eagle.param`.
+### [SWIFT](http://icc.dur.ac.uk/swift/):
+#### SWIFT-Benchmark
+````
+    ssh cosma
+    cd dc-wood2
+    curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/SWIFT-Benchmark.tar.gz | tar xf
+    cd SWIFT-Benchmark
+    ./autogen.sh && ./configure --disable-doxygen-doc && make
+    cd swiftsim/examples/EAGLE_25
+    bsub -P ds006 -q cosma5 -W 72:00 -n 512 -J `basename $PWD` -oo ./`basename $PWD`_out.%J -eo ./`basename $PWD`_err.%J -N -R "span[ptile=1]" mpirun ../swift_mpi -s -a -t 16 -n 4096 eagle_25.yml
+````
+See `SWIFT-Benchmark-Script.slurm` for further options (note this is a SLURM submit script). `-n` controls the number of time steps` (try using small number to start with).
+
+### Todo:
+1. Convert above to equivalent `submit.sh` scripts e.g.
+````
+#BSUB -P ds006
+#BSUB -q cosma5
+#BSUB -W 72:00
+#BSUB -n 512
+#BSUB -J `basename $PWD`
+#BSUB -oo ./`basename $PWD`_out.%J
+#BSUB -eo ./`basename $PWD`_err.%J
+#BSUB -N
+#BSUB ...
+mpirun ...
+````
+2. Figure out if/why `L50` fails with HDF5 error
