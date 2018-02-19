@@ -13,7 +13,7 @@
 ````
 ssh cosma
 cd dc-wood2
-curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_50.tar | tar x
+curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_50.tar | tar x
 cd L50
 (cd Gadget && make clean && make)
 cat >submit.lsf.sh <<'EOF'
@@ -34,7 +34,7 @@ See `submit.sh` for further options. Simulation can be controlled using `eagle.p
 ````
 ssh cosma
 cd dc-wood2
-curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_IO.tar.gz | tar x
+curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_IO.tar.gz | tar x
 cd L25_io_heavy
 (cd Gadget && make clean && make)
 cat >submit.lsf.sh <<'EOF'
@@ -56,7 +56,7 @@ See `mpi_submit` for further options. Simulation can be controlled using `eagle.
 ````
 ssh cosma
 cd dc-wood2
-curl -k --digest -u benchmark:t%st\!ng https://www.cosma.dur.ac.uk/benchmark/SWIFT-Benchmark.tar.gz | tar xf
+curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/SWIFT-Benchmark.tar.gz | tar xf
 cd SWIFT-Benchmark
 ./autogen.sh && ./configure --disable-doxygen-doc && make
 cd swiftsim/examples/EAGLE_25
