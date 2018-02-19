@@ -38,7 +38,7 @@ See `mpi_submit` for further options. Simulation can be controlled using `eagle.
 ````
 See `SWIFT-Benchmark-Script.slurm` for further options (note this is a SLURM submit script). `-n` controls the number of time steps` (try using small number to start with).
 
-### Todo:
+### TODO:
 1. Convert above to equivalent `submit.sh` scripts e.g.
 ````
 #BSUB -P ds006
@@ -52,4 +52,5 @@ See `SWIFT-Benchmark-Script.slurm` for further options (note this is a SLURM sub
 #BSUB ...
 mpirun ...
 ````
+Then `bsub <submit.sh`.
 2. Figure out if/why `L50` fails with HDF5 error
