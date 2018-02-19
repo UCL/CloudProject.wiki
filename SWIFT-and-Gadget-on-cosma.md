@@ -16,7 +16,7 @@ cd dc-wood2
 curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_50.tar | tar x
 cd L50
 (cd Gadget && make clean && make)
-cat >submit.lsf.sh <<'EOF'
+cat >submit.lsf.sh <<EOF
 #BSUB -P ds006
 #BSUB -q cosma5
 #BSUB -W 72:00
@@ -37,7 +37,7 @@ cd dc-wood2
 curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/Benchmark_EAGLE_IO.tar.gz | tar x
 cd L25_io_heavy
 (cd Gadget && make clean && make)
-cat >submit.lsf.sh <<'EOF'
+cat >submit.lsf.sh <<EOF
 #BSUB -P ds006
 #BSUB -q cosma5
 #BSUB -W 72:00
@@ -60,7 +60,7 @@ curl -k --digest -u benchmark:password https://www.cosma.dur.ac.uk/benchmark/SWI
 cd SWIFT-Benchmark/swiftsim
 ./autogen.sh && ./configure --disable-doxygen-doc && make
 cd examples/EAGLE_25
-cat >submit.lsf.sh <<'EOF'
+cat >submit.lsf.sh <<EOF
 #BSUB -P ds006
 #BSUB -q cosma5
 #BSUB -W 72:00
