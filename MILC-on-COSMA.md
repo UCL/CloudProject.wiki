@@ -1,4 +1,4 @@
-Assuming COSMA account setup is complete (e.g. as in [SWIFT-and-Gadget-on-cosma](https://github.com/UCL/CloudProject/wiki/SWIFT-and-Gadget-on-cosma)), a working compilation (Intel CC 2017, AVX, static Intel and OMP linking, IPO, -fast) can be achieved on COSMA with the following:
+Assuming COSMA account setup is complete (e.g. as in [SWIFT-and-Gadget-on-cosma](https://github.com/UCL/CloudProject/wiki/SWIFT-and-Gadget-on-cosma)), a working compilation of MILC (Intel CC 2017, AVX, static Intel and OMP linking, IPO, -fast) can be achieved on COSMA with the following:
 
 ```
 cd ~
