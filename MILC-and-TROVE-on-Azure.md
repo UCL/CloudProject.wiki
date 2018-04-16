@@ -27,4 +27,28 @@ Get ssh address from the resource's Portal page. SSH in with username@ip.
 
 SCP the files `./qla_bench-qla-1.7.1-f3` and `./qla_bench-qla-1.7.1-d3` from a version of MILC compiled on COSMA or another system with `-static-intel -qopenmp-link=static -static` - ideally reuse the instructions at [[MILC-on-COSMA]].
 
-Run `./qla_bench-qla-1.7.1-f3` and `./qla_bench-qla-1.7.1-d3`
+Run `./qla_bench-qla-1.7.1-f3` and `./qla_bench-qla-1.7.1-d3` 
+
+# TROVE
+
+```
+scp sc676@alice2.le.ac.uk:dirac/uol_dirac25x.tar.gz .
+tar zxf uol_dirac25x.tar.gz
+cd Dirac_Benchmarks/TROVE_Benchmark/TROVE
+```
+SCP compiled versions of the code from elsewhere e.g.
+```
+scp sc676@alice2.le.ac.uk:dirac/Dirac_Benchmarks/TROVE_Benchmark/TROVE/trove_m\{SSE4_@,AVX,AVX2\}.x .
+cd ..
+```
+Edit the scripts to only run 8 and 16-thread tests:
+```
+sed -i '9s/.*/THREAD_LIST="16 8"/' run_trove.sh
+sed -i '8s/.*/CPN=16/' run_trove_numa.sh
+```
+Run tests:
+```
+export OMP_NUM_THREADS=16
+./run_trove.sh
+./run_trove_name.sh
+```
