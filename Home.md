@@ -22,7 +22,7 @@ GRID (up to 16 nodes) [#3](https://github.com/UCL/CloudProject/issues/3) |   |  
 MILC (1 Node) [#4](https://github.com/UCL/CloudProject/issues/4) | [Sam](https://github.com/spco) ([[notes\|MILC-on-COSMA]])  | [Sam](https://github.com/spco) |   |   |  
 GADGET [#5](https://github.com/UCL/CloudProject/issues/5) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#gadget]])   |  |   |   |  
 SWIFT [#6](https://github.com/UCL/CloudProject/issues/6) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#swift]])   |  |   |   |  
-UCLCHEM+BAYES [#7](https://github.com/UCL/CloudProject/issues/7)/[8](https://github.com/UCL/CloudProject/issues/8) |   | [Jon](https://github.com/jonholdship)  |   |   |  
+UCLCHEM+BAYES [#7](https://github.com/UCL/CloudProject/issues/7)/[8](https://github.com/UCL/CloudProject/issues/8) |    [Jon](https://github.com/jonholdship) | |   |   |  
 Trove [#13](https://github.com/UCL/CloudProject/issues/13) | [Sam](https://github.com/spco) ([[notes\|TROVE-on-COSMA]])  | [Sam](https://github.com/spco) |   |   |  
 
 `*` - towards the end. To test how it's shared across different sites (Cambridge and RAL)
