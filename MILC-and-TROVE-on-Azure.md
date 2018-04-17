@@ -38,7 +38,7 @@ cd Dirac_Benchmarks/TROVE_Benchmark/TROVE
 ```
 SCP compiled versions of the code from elsewhere e.g.
 ```
-scp sc676@alice2.le.ac.uk:dirac/Dirac_Benchmarks/TROVE_Benchmark/TROVE/trove_m\{SSE4_@,AVX,AVX2\}.x .
+scp sc676@alice2.le.ac.uk:dirac/Dirac_Benchmarks/TROVE_Benchmark/TROVE/trove_m\{SSE4_2,AVX,AVX2\}.x .
 cd ..
 ```
 Edit the scripts to only run 8 and 16-thread tests:
