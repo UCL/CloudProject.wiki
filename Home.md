@@ -20,8 +20,8 @@ Application | DiRAC | Azure | Alaska* | GCP | DiRAC cds3cpu (singularity) `modul
 GRID (1nodes) [#3](https://github.com/UCL/CloudProject/issues/3)|   | [David](https://github.com/dpshelio) |  |   |
 GRID (up to 16 nodes) [#3](https://github.com/UCL/CloudProject/issues/3) |   |   |   |   |  
 MILC (1 Node) [#4](https://github.com/UCL/CloudProject/issues/4) | [Sam](https://github.com/spco) ([[notes\|MILC-on-COSMA]])  | [Sam](https://github.com/spco) ([[notes\|MILC-and-TROVE-on-Azure#milc]]) |   |   |  
-GADGET [#5](https://github.com/UCL/CloudProject/issues/5) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#gadget]])   |  |   |   |  
-SWIFT [#6](https://github.com/UCL/CloudProject/issues/6) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#swift]])   |  |   |   |  
+GADGET [#5](https://github.com/UCL/CloudProject/issues/5) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#gadget]])   | Mayeul |   |   |  
+SWIFT [#6](https://github.com/UCL/CloudProject/issues/6) | [Mark](https://github.com/mwoodbri) ([[notes\|SWIFT-and-Gadget-on-cosma#swift]])   | Mayeul |   |   |  
 UCLCHEM+BAYES [#7](https://github.com/UCL/CloudProject/issues/7)/[8](https://github.com/UCL/CloudProject/issues/8) |    [Jon](https://github.com/jonholdship) | |   |   |  
 Trove [#13](https://github.com/UCL/CloudProject/issues/13) | [Sam](https://github.com/spco) ([[notes\|TROVE-on-COSMA]])  | [Sam](https://github.com/spco) ([[notes\|MILC-and-TROVE-on-Azure#trove]]) |   |   |  
 
