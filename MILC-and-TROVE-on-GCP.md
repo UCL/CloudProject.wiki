@@ -35,3 +35,21 @@ On the VM, run  the same commands as [[here | https://github.com/UCL/CloudProjec
 # Trove
 
 On the VM, run the same commands as [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#trove]]
+
+# Singularity
+To run a Singularity image of MILC on GCP:
+
+Create a VM from the template (instance-template-1) above, and name it instance-template-singularity.
+```
+sudo yum install wget tar gzip make gcc
+VERSION=2.4.5
+wget https://github.com/singularityware/singularity/releases/download/$VERSION/singularity-$VERSION.tar.gz
+tar xvf singularity-$VERSION.tar.gz
+tar xvf singularity-$VERSION.tar.gz
+cd singularity-$VERSION
+./configure --prefix=/usr/local
+make
+sudo make install
+singularity pull --name spco-singularity-recipes-milc-intel.simg shub://spco/singularity-recipes:milc-intel
+singularity run spco-singularity-recipes-milc-intel.simg 
+```
