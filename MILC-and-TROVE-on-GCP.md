@@ -30,10 +30,8 @@ To spin up an instance from the template:
 
 # MILC
 
-On the VM, run (identically to [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#milc]])
-```
-scp sc676@alice2.le.ac.uk:MILCmk-v1/qla_bench-qla* .
-./qla_bench-qla-1.7.1-f3
-./qla_bench-qla-1.7.1-d3
-```
-to scp the compiled binaries from ALICE2 and run them.
+On the VM, run  the same commands as [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#milc]])
+
+# Trove
+
+On the VM, run the same commands as [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#trove]]
