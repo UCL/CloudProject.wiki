@@ -30,7 +30,7 @@ To spin up an instance from the template:
 
 # MILC
 
-On the VM, run  the same commands as [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#milc]])
+On the VM, run  the same commands as [[here | https://github.com/UCL/CloudProject/wiki/MILC-and-TROVE-on-Azure#milc]]
 
 # Trove
 
