@@ -50,5 +50,5 @@ Run tests:
 ```
 export OMP_NUM_THREADS=16
 ./run_trove.sh
-./run_trove_name.sh
+./run_trove_numa.sh
 ```
