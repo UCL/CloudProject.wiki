@@ -31,7 +31,7 @@ scp sc676@alice2.le.ac.uk:MILCmk-v1/qla_bench-qla* .
 ./qla_bench-qla-1.7.1-f3
 ./qla_bench-qla-1.7.1-d3
 ```
-to scp the compiled binaries from ALICE2 and run them. These binaries should be from a version of MILC compiled on COSMA or another system with `-static-intel -qopenmp-link=static -static` - ideally reuse the instructions at [[MILC-on-COSMA]].
+to scp the compiled binaries from ALICE2 and run them. These binaries should be from a version of MILC compiled on COSMA or another system with `-static-intel -qopenmp-link=static -static` - ideally reuse the instructions at [[MILC-and-TROVE-on-COSMA]].
 
 # TROVE
 
