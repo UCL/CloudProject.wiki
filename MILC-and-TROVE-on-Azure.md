@@ -28,6 +28,7 @@ Get ssh address from the resource's Portal page. SSH in with username@ip.
 On the VM, run
 ```
 scp sc676@alice2.le.ac.uk:MILCmk-v1/qla_bench-qla* .
+export OMP_NUM_THREADS=16
 ./qla_bench-qla-1.7.1-f3
 ./qla_bench-qla-1.7.1-d3
 ```
