@@ -15,7 +15,7 @@ via the Azure Portal - attempts via PowerShell didn't work.
 * Set Resource Group > Use existing=Cloudbenchmark
 * Location=East US
 * OK
-* Select D32S_V3 Standard
+* Select F32s_v2 Standard (Skylake) or D32S_V3 Standard (Haswell)
 * Leave all Settings as is
 * Create
 
